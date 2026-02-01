@@ -1,0 +1,12 @@
+[
+  {
+    "Model": "Gradient Boosting Classifier",
+    "Accuracy": 0.9833,
+    "AUC": 1.0,
+    "Recall": 0.9474,
+    "Prec.": 1.0,
+    "F1": 0.973,
+    "Kappa": 0.9609,
+    "MCC": 0.9617
+  }
+]

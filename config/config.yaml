@@ -1,0 +1,79 @@
+paths:
+  raw_data: data/raw/Heart_failure_clinical_records_dataset.csv
+  processed_dir: data/processed
+  model_dir: models
+  reports_dir: reports
+  figures_dir: reports/figures
+
+kaggle:
+  dataset: fedesoriano/heart-failure-prediction
+  file_name: heart.csv
+  description: >-
+    Kaggle Heart Failure Prediction dataset with clinical and lifestyle
+    attributes for heart disease classification tasks.
+
+training:
+  target: DEATH_EVENT
+  target_alternatives:
+    - HeartDisease
+    - target
+  test_size: 0.2
+  random_state: 42
+  hyperparameter_search:
+    enabled: true
+    n_iter: 20
+    cv: 5
+    scoring: roc_auc
+  classifier:
+    type: gradient_boosting
+    n_estimators: 300
+    learning_rate: 0.05
+    max_depth: 3
+    min_samples_leaf: 2
+    subsample: 0.9
+
+xai:
+  shap_sample_size: 200
+  shap_plot: shap_summary.png
+  shap_importance_json: shap_feature_importance.json
+  shap_top_features: 5
+  roc_plot: roc_curve.png
+
+chestxray:
+  root_dir: data/raw/archive
+  images_subdirs:
+    - images_001
+    - images_002
+    - images_003
+  metadata_csv: data/raw/archive/Data_Entry_2017.csv
+  label_positive: Cardiomegaly
+  label_negative: No Finding
+  max_samples_per_class: 2000
+
+xray_training:
+  num_epochs: 5
+  batch_size: 16
+  learning_rate: 0.0005
+  weight_decay: 0.0001
+  image_size: 224
+  num_workers: 2
+  device: cuda
+  train_split: 0.8
+
+mri:
+  volumes_dir: data/raw/ACDC_preprocessed/ACDC_training_volumes
+  lv_label: 3
+  ef_threshold: 0.4
+
+mri_training:
+  num_epochs: 10
+  batch_size: 16
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  image_size: 224
+  num_workers: 2
+  device: cuda
+  train_split: 0.8
+  backbone: resnet18
+  use_pretrained_weights: false
+

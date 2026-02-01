@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2025-12-10T04:53:23",
+    "backbone": "resnet18",
+    "accuracy": 0.75,
+    "auc": 0.8214,
+    "recall": 0.5606,
+    "precision": 0.6727,
+    "f1": 0.6116,
+    "kappa": 0.4295,
+    "mcc": 0.4334,
+    "best_val_accuracy": 0.75,
+    "history_path": "reports\\mri_training_metrics_resnet18.json",
+    "gradcam_path": "reports\\mri_gradcam_resnet18.png",
+    "checkpoint_path": "models\\mri_failure_classifier_resnet18.pt"
+  }
+]

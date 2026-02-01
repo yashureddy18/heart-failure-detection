@@ -1,0 +1,50 @@
+[
+  {
+    "feature": "num__time",
+    "mean_abs_shap": 0.5058624541528366
+  },
+  {
+    "feature": "num__serum_creatinine",
+    "mean_abs_shap": 0.23036104034396407
+  },
+  {
+    "feature": "num__ejection_fraction",
+    "mean_abs_shap": 0.1888311360460679
+  },
+  {
+    "feature": "num__age",
+    "mean_abs_shap": 0.08836714745236415
+  },
+  {
+    "feature": "num__serum_sodium",
+    "mean_abs_shap": 0.07841520528112454
+  },
+  {
+    "feature": "num__platelets",
+    "mean_abs_shap": 0.07362725860642359
+  },
+  {
+    "feature": "num__creatinine_phosphokinase",
+    "mean_abs_shap": 0.05246625027238066
+  },
+  {
+    "feature": "num__high_blood_pressure",
+    "mean_abs_shap": 0.0238649615522345
+  },
+  {
+    "feature": "num__diabetes",
+    "mean_abs_shap": 0.023691661028986
+  },
+  {
+    "feature": "num__anaemia",
+    "mean_abs_shap": 0.02365887552788877
+  },
+  {
+    "feature": "num__sex",
+    "mean_abs_shap": 0.011232044183772915
+  },
+  {
+    "feature": "num__smoking",
+    "mean_abs_shap": 0.007955329159041274
+  }
+]

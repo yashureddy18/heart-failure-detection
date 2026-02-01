@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Failure Digital Twin</title>
+    <style>
+        :root {
+            --bg-dark: #05060a;
+            --card: #101322;
+            --accent: #ff4d6d;
+            --accent-muted: #ff7a94;
+            --text: #f7f8ff;
+            --muted: #99a0c2;
+            --outline: rgba(255,255,255,0.06);
+            --success: #2dd881;
+            --warn: #ffbd3f;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+            background: radial-gradient(circle at 15% 20%, rgba(255,77,109,0.3), transparent 40%),
+                        radial-gradient(circle at 80% 0%, rgba(32,93,252,0.3), transparent 45%),
+                        var(--bg-dark);
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 20px;
+        }
+
+        .app-shell {
+            width: min(1200px, 100%);
+            display: grid;
+            gap: 24px;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, rgba(255,77,109,0.9), rgba(32,93,252,0.85));
+            border-radius: 22px;
+            padding: 32px 36px;
+            box-shadow: 0 40px 60px rgba(0,0,0,0.30);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 4vw, 44px);
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            color: rgba(255,255,255,0.85);
+            font-size: 16px;
+        }
+
+        .main-card {
+            background: var(--card);
+            border-radius: 22px;
+            padding: 32px;
+            border: 1px solid var(--outline);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+        }
+
+        .mode-tabs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            border: 1px solid var(--outline);
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 28px;
+            background: rgba(255,255,255,0.02);
+        }
+
+        .tab {
+            padding: 18px;
+            text-align: center;
+            font-weight: 600;
+            cursor: pointer;
+            color: var(--muted);
+            transition: all 0.25s ease;
+        }
+
+        .tab.active {
+            background: rgba(255,255,255,0.08);
+            color: var(--text);
+        }
+
+        .workflow {
+            display: none;
+        }
+
+        .workflow.active {
+            display: block;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px 22px;
+        }
+
+        .form-group label {
+            font-size: 13px;
+            letter-spacing: 0.5px;
+            color: var(--muted);
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            border: 1px solid var(--outline);
+            background: rgba(255,255,255,0.03);
+            color: var(--text);
+            padding: 12px 14px;
+            border-radius: 10px;
+            font-size: 15px;
+        }
+
+        .cta-row {
+            margin-top: 28px;
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            flex: 1;
+            min-width: 180px;
+            padding: 14px;
+            border-radius: 999px;
+            border: none;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            box-shadow: 0 12px 30px rgba(255,77,109,0.4);
+        }
+
+        .btn-ghost {
+            background: transparent;
+            border: 1px solid var(--outline);
+            color: var(--muted);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .mri-drop {
+            border: 1px dashed rgba(255,255,255,0.25);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            background: rgba(255,255,255,0.02);
+            margin-bottom: 20px;
+        }
+
+        .mri-drop p {
+            color: var(--muted);
+            margin-bottom: 12px;
+        }
+
+        .mri-drop input {
+            display: none;
+        }
+
+        .upload-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            border-radius: 999px;
+            border: 1px solid var(--outline);
+            cursor: pointer;
+            color: var(--text);
+            font-weight: 600;
+            background: rgba(255,255,255,0.03);
+        }
+
+        .status-box,
+        .error {
+            margin-top: 24px;
+            border-radius: 14px;
+            padding: 18px 20px;
+            border-left: 4px solid var(--accent);
+            background: rgba(255,77,109,0.09);
+            display: none;
+        }
+
+        .status-box.show,
+        .error.show {
+            display: block;
+        }
+
+        .status-box[data-tone="positive"] {
+            border-left-color: var(--success);
+            background: rgba(45,216,129,0.08);
+        }
+
+        .status-box[data-tone="neutral"] {
+            border-left-color: var(--warn);
+            background: rgba(255,189,63,0.08);
+        }
+
+        .status-box h2 {
+            margin-bottom: 12px;
+            font-size: 22px;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+        }
+
+        .kpi {
+            border-radius: 12px;
+            padding: 16px;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--outline);
+        }
+
+        .kpi span {
+            display: block;
+            color: var(--muted);
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+        }
+
+        .kpi strong {
+            font-size: 24px;
+        }
+
+        .loading {
+            display: none;
+            margin-top: 16px;
+            text-align: center;
+            color: var(--muted);
+        }
+
+        .loading.show {
+            display: block;
+        }
+
+        @media (max-width: 640px) {
+            .main-card {
+                padding: 22px;
+            }
+
+            .cta-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-shell">
+        <div class="hero">
+            <h1>Digital Heart Failure Triage</h1>
+            <p>Blend structured clinical insights with MRI intelligence to estimate patient deterioration risk.</p>
+        </div>
+
+        <div class="main-card">
+            <div class="mode-tabs">
+                <div class="tab active" data-target="tabular-workflow">Manual Inputs</div>
+                <div class="tab" data-target="mri-workflow">MRI Scan Upload</div>
+            </div>
+
+            <div id="tabular-workflow" class="workflow active">
+                <form id="predictionForm">
+                    <div class="form-grid" id="formContainer"></div>
+                    <div class="cta-row">
+                        <button type="submit" class="btn btn-primary">Run Risk Scan</button>
+                        <button type="reset" class="btn btn-ghost">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="mri-workflow" class="workflow">
+                <div class="mri-drop" id="dropZone">
+                    <p>Drag &amp; drop HDF5/PNG cardiac MRI slices or choose a file.</p>
+                    <label class="upload-label">
+                        <input type="file" id="mriFile" accept=".h5,.hdf5,.png,.jpg,.jpeg,.bmp,.tif,.tiff" />
+                        📁 Choose MRI Scan
+                    </label>
+                    <small id="fileMeta" style="display:block;margin-top:10px;color:var(--muted);"></small>
+                </div>
+                <button id="mriAnalyze" class="btn btn-primary" disabled>Analyze MRI</button>
+            </div>
+
+            <div class="loading" id="loading">
+                ⏳ Modeling cardiovascular dynamics...
+            </div>
+
+            <div class="error" id="error"></div>
+
+            <div class="status-box" id="resultBox">
+                <h2 id="resultTitle"></h2>
+                <p id="resultSummary" style="margin-bottom:16px;color:var(--muted);"></p>
+                <div class="kpi-grid" id="kpiGrid"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const features = {{ features | tojson }};
+        const tabs = document.querySelectorAll('.tab');
+        const workflows = document.querySelectorAll('.workflow');
+        const formContainer = document.getElementById('formContainer');
+        const form = document.getElementById('predictionForm');
+        const resultBox = document.getElementById('resultBox');
+        const resultTitle = document.getElementById('resultTitle');
+        const resultSummary = document.getElementById('resultSummary');
+        const kpiGrid = document.getElementById('kpiGrid');
+        const errorDiv = document.getElementById('error');
+        const loadingDiv = document.getElementById('loading');
+        const dropZone = document.getElementById('dropZone');
+        const mriFileInput = document.getElementById('mriFile');
+        const mriAnalyzeBtn = document.getElementById('mriAnalyze');
+        const fileMeta = document.getElementById('fileMeta');
+        let selectedFile = null;
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                workflows.forEach(flow => flow.classList.remove('active'));
+                tab.classList.add('active');
+                document.getElementById(tab.dataset.target).classList.add('active');
+                clearFeedback();
+            });
+        });
+
+        Object.entries(features).forEach(([name, config]) => {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'form-group';
+
+            const label = document.createElement('label');
+            label.textContent = config.label;
+            label.setAttribute('for', name);
+
+            let input;
+            if (config.type === 'select') {
+                input = document.createElement('select');
+                input.required = true;
+                const empty = document.createElement('option');
+                empty.value = '';
+                empty.textContent = `Select ${config.label}`;
+                input.appendChild(empty);
+                Object.entries(config.options).forEach(([value, text]) => {
+                    const opt = document.createElement('option');
+                    opt.value = value;
+                    opt.textContent = text;
+                    input.appendChild(opt);
+                });
+            } else {
+                input = document.createElement('input');
+                input.type = config.type;
+                input.placeholder = config.placeholder || '';
+                if (config.min !== undefined) input.min = config.min;
+                if (config.max !== undefined) input.max = config.max;
+                if (config.step) input.step = config.step;
+                input.required = true;
+            }
+            input.name = name;
+
+            wrapper.appendChild(label);
+            wrapper.appendChild(input);
+            formContainer.appendChild(wrapper);
+        });
+
+        form.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            const data = Object.fromEntries(new FormData(form).entries());
+            await submitJSON('/predict', data);
+        });
+
+        form.addEventListener('reset', clearFeedback);
+
+        ['dragenter','dragover'].forEach(evt => {
+            dropZone.addEventListener(evt, e => {
+                e.preventDefault();
+                dropZone.style.borderColor = 'var(--accent)';
+            });
+        });
+        ['dragleave','drop'].forEach(evt => {
+            dropZone.addEventListener(evt, e => {
+                e.preventDefault();
+                dropZone.style.borderColor = 'rgba(255,255,255,0.25)';
+            });
+        });
+        dropZone.addEventListener('drop', e => {
+            const file = e.dataTransfer.files[0];
+            handleFileSelection(file);
+        });
+        dropZone.addEventListener('click', () => mriFileInput.click());
+        mriFileInput.addEventListener('change', e => {
+            const file = e.target.files[0];
+            handleFileSelection(file);
+        });
+
+        mriAnalyzeBtn.addEventListener('click', async () => {
+            if (!selectedFile) return;
+            const body = new FormData();
+            body.append('mri_file', selectedFile);
+            await submitFormData('/analyze_mri', body);
+        });
+
+        function handleFileSelection(file) {
+            if (!file) return;
+            selectedFile = file;
+            mriAnalyzeBtn.disabled = false;
+            fileMeta.textContent = `${file.name} • ${(file.size / 1024 / 1024).toFixed(2)} MB`;
+        }
+
+        async function submitJSON(url, payload) {
+            clearFeedback();
+            setLoading(true);
+            try {
+                const res = await fetch(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload),
+                });
+                const data = await res.json();
+                setLoading(false);
+                handleResponse(data);
+            } catch (err) {
+                setLoading(false);
+                showError(err.message || 'Unexpected error');
+            }
+        }
+
+        async function submitFormData(url, payload) {
+            clearFeedback();
+            setLoading(true);
+            try {
+                const res = await fetch(url, { method: 'POST', body: payload });
+                const data = await res.json();
+                setLoading(false);
+                handleResponse(data);
+            } catch (err) {
+                setLoading(false);
+                showError(err.message || 'Unexpected error');
+            }
+        }
+
+        function handleResponse(result) {
+            if (!result.success) {
+                showError(result.error || 'Unable to process request.');
+                return;
+            }
+
+            const isPositive = result.risk_level && result.risk_level.toLowerCase().includes('high');
+            const tone = isPositive ? 'neutral' : 'positive';
+            resultBox.dataset.tone = tone;
+            resultTitle.textContent = result.prediction || `Failure Probability: ${result.failure_percentage}%`;
+            resultSummary.textContent = result.summary || 'Model inference completed.';
+
+            kpiGrid.innerHTML = '';
+            const metrics = result.mode === 'mri'
+                ? [
+                    { label: 'Failure %', value: `${result.failure_percentage}%` },
+                    { label: 'Risk Level', value: result.risk_level },
+                    { label: 'Confidence', value: `${result.confidence}%` },
+                ]
+                : [
+                    { label: 'Disease Probability', value: `${result.probability_disease}%` },
+                    { label: 'No Disease Probability', value: `${result.probability_no_disease}%` },
+                    { label: 'Model Confidence', value: `${result.confidence}%` },
+                ];
+
+            metrics.forEach(({ label, value }) => {
+                const card = document.createElement('div');
+                card.className = 'kpi';
+                card.innerHTML = `<span>${label}</span><strong>${value}</strong>`;
+                kpiGrid.appendChild(card);
+            });
+
+            resultBox.classList.add('show');
+        }
+
+        function showError(message) {
+            errorDiv.textContent = `⚠️ ${message}`;
+            errorDiv.classList.add('show');
+        }
+
+        function clearFeedback() {
+            errorDiv.classList.remove('show');
+            resultBox.classList.remove('show');
+            resultSummary.textContent = '';
+            kpiGrid.innerHTML = '';
+        }
+
+        function setLoading(state) {
+            loadingDiv.classList.toggle('show', state);
+        }
+    </script>
+</body>
+</html>

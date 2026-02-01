@@ -1,0 +1,802 @@
+[
+  {
+    "patient_id": "patient001",
+    "ef": 0.2365333773959022,
+    "label": 1,
+    "ed_volume": 12104.0,
+    "es_volume": 9241.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient002",
+    "ef": 0.29141169023000635,
+    "label": 1,
+    "ed_volume": 14217.0,
+    "es_volume": 10074.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient003",
+    "ef": 0.12872772189871184,
+    "label": 1,
+    "ed_volume": 11334.0,
+    "es_volume": 9875.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient004",
+    "ef": 0.13178072375492655,
+    "label": 1,
+    "ed_volume": 13955.0,
+    "es_volume": 12116.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient005",
+    "ef": 0.22937776266575993,
+    "label": 1,
+    "ed_volume": 14705.0,
+    "es_volume": 11332.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient006",
+    "ef": 0.14360216055131308,
+    "label": 1,
+    "ed_volume": 10738.0,
+    "es_volume": 9196.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient007",
+    "ef": 0.10476730987514188,
+    "label": 1,
+    "ed_volume": 8810.0,
+    "es_volume": 7887.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient008",
+    "ef": 0.16973028689228656,
+    "label": 1,
+    "ed_volume": 11642.0,
+    "es_volume": 9666.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient009",
+    "ef": 0.14975334742776603,
+    "label": 1,
+    "ed_volume": 14190.0,
+    "es_volume": 12065.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient010",
+    "ef": 0.10758767617174697,
+    "label": 1,
+    "ed_volume": 12204.0,
+    "es_volume": 10891.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient011",
+    "ef": 0.12308264385981221,
+    "label": 1,
+    "ed_volume": 10757.0,
+    "es_volume": 9433.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient012",
+    "ef": 0.24430559949383107,
+    "label": 1,
+    "ed_volume": 12644.0,
+    "es_volume": 9555.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient013",
+    "ef": 0.3086323655328092,
+    "label": 1,
+    "ed_volume": 12847.0,
+    "es_volume": 8882.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient014",
+    "ef": 0.1420340120832401,
+    "label": 1,
+    "ed_volume": 17876.0,
+    "es_volume": 15337.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient015",
+    "ef": 0.25734024179620035,
+    "label": 1,
+    "ed_volume": 10422.0,
+    "es_volume": 7740.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient016",
+    "ef": 0.1066287244727151,
+    "label": 1,
+    "ed_volume": 17922.0,
+    "es_volume": 16011.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient017",
+    "ef": 0.13664423943955054,
+    "label": 1,
+    "ed_volume": 14417.0,
+    "es_volume": 12447.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient018",
+    "ef": 0.22753472550316545,
+    "label": 1,
+    "ed_volume": 10583.0,
+    "es_volume": 8175.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient019",
+    "ef": 0.27450980392156865,
+    "label": 1,
+    "ed_volume": 15402.0,
+    "es_volume": 11174.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient020",
+    "ef": 0.17290429498688026,
+    "label": 1,
+    "ed_volume": 7241.0,
+    "es_volume": 5989.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient021",
+    "ef": 0.6755923401493021,
+    "label": 0,
+    "ed_volume": 6162.0,
+    "es_volume": 1999.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient022",
+    "ef": 0.649393605292172,
+    "label": 0,
+    "ed_volume": 3628.0,
+    "es_volume": 1272.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient023",
+    "ef": 0.6794019933554817,
+    "label": 0,
+    "ed_volume": 3612.0,
+    "es_volume": 1158.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient024",
+    "ef": 0.7210377600821988,
+    "label": 0,
+    "ed_volume": 3893.0,
+    "es_volume": 1086.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient025",
+    "ef": 0.6298039215686274,
+    "label": 0,
+    "ed_volume": 8925.0,
+    "es_volume": 3304.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient026",
+    "ef": 0.5002461235540241,
+    "label": 0,
+    "ed_volume": 8126.0,
+    "es_volume": 4061.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient027",
+    "ef": 0.6963036963036963,
+    "label": 0,
+    "ed_volume": 7007.0,
+    "es_volume": 2128.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient028",
+    "ef": 0.6881376275255051,
+    "label": 0,
+    "ed_volume": 4999.0,
+    "es_volume": 1559.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient029",
+    "ef": 0.8186793575252825,
+    "label": 0,
+    "ed_volume": 8405.0,
+    "es_volume": 1524.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient030",
+    "ef": 0.7458881578947368,
+    "label": 0,
+    "ed_volume": 3648.0,
+    "es_volume": 927.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient031",
+    "ef": 0.7291242362525459,
+    "label": 0,
+    "ed_volume": 7856.0,
+    "es_volume": 2128.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient032",
+    "ef": 0.7994474240208028,
+    "label": 0,
+    "ed_volume": 6153.0,
+    "es_volume": 1234.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient033",
+    "ef": 0.7146833681280446,
+    "label": 0,
+    "ed_volume": 5748.0,
+    "es_volume": 1640.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient034",
+    "ef": 0.772338642078793,
+    "label": 0,
+    "ed_volume": 5965.0,
+    "es_volume": 1358.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient035",
+    "ef": 0.6681345076060848,
+    "label": 0,
+    "ed_volume": 7494.0,
+    "es_volume": 2487.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient036",
+    "ef": 0.5940363636363636,
+    "label": 0,
+    "ed_volume": 6875.0,
+    "es_volume": 2791.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient037",
+    "ef": 0.654891304347826,
+    "label": 0,
+    "ed_volume": 1840.0,
+    "es_volume": 635.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient038",
+    "ef": 0.5269872423945045,
+    "label": 0,
+    "ed_volume": 20380.0,
+    "es_volume": 9640.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient039",
+    "ef": 0.7171625544267054,
+    "label": 0,
+    "ed_volume": 5512.0,
+    "es_volume": 1559.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient040",
+    "ef": 0.5046812304948729,
+    "label": 0,
+    "ed_volume": 6729.0,
+    "es_volume": 3333.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient041",
+    "ef": 0.36072637734687596,
+    "label": 1,
+    "ed_volume": 3249.0,
+    "es_volume": 2077.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient042",
+    "ef": 0.3307535046728972,
+    "label": 1,
+    "ed_volume": 6848.0,
+    "es_volume": 4583.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient043",
+    "ef": 0.3308690404345202,
+    "label": 1,
+    "ed_volume": 6628.0,
+    "es_volume": 4435.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient044",
+    "ef": 0.39123405784084786,
+    "label": 1,
+    "ed_volume": 5567.0,
+    "es_volume": 3389.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient045",
+    "ef": 0.29705755084379054,
+    "label": 1,
+    "ed_volume": 9244.0,
+    "es_volume": 6498.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient046",
+    "ef": 0.42186571598336303,
+    "label": 0,
+    "ed_volume": 8415.0,
+    "es_volume": 4865.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient047",
+    "ef": 0.16735594154948993,
+    "label": 1,
+    "ed_volume": 7254.0,
+    "es_volume": 6040.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient048",
+    "ef": 0.32494597097869715,
+    "label": 1,
+    "ed_volume": 6478.0,
+    "es_volume": 4373.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient049",
+    "ef": 0.2083076923076923,
+    "label": 1,
+    "ed_volume": 6500.0,
+    "es_volume": 5146.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient050",
+    "ef": 0.1644396551724138,
+    "label": 1,
+    "ed_volume": 13920.0,
+    "es_volume": 11631.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient051",
+    "ef": 0.43558827262342936,
+    "label": 0,
+    "ed_volume": 7879.0,
+    "es_volume": 4447.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient052",
+    "ef": 0.3367061642923712,
+    "label": 1,
+    "ed_volume": 7511.0,
+    "es_volume": 4982.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient053",
+    "ef": 0.24806013579049466,
+    "label": 1,
+    "ed_volume": 8248.0,
+    "es_volume": 6202.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient054",
+    "ef": 0.2582466238653974,
+    "label": 1,
+    "ed_volume": 9034.0,
+    "es_volume": 6701.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient055",
+    "ef": 0.2815052508751459,
+    "label": 1,
+    "ed_volume": 6856.0,
+    "es_volume": 4926.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient056",
+    "ef": 0.37120662868979803,
+    "label": 1,
+    "ed_volume": 9655.0,
+    "es_volume": 6071.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient057",
+    "ef": 0.24387579310055044,
+    "label": 1,
+    "ed_volume": 23799.0,
+    "es_volume": 17995.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient058",
+    "ef": 0.25352617738465216,
+    "label": 1,
+    "ed_volume": 8366.0,
+    "es_volume": 6245.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient059",
+    "ef": 0.4169504846738276,
+    "label": 0,
+    "ed_volume": 7634.0,
+    "es_volume": 4451.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient060",
+    "ef": 0.35851565333011,
+    "label": 1,
+    "ed_volume": 8273.0,
+    "es_volume": 5307.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient061",
+    "ef": 0.6254931301863692,
+    "label": 0,
+    "ed_volume": 7351.0,
+    "es_volume": 2753.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient062",
+    "ef": 0.5679870280287237,
+    "label": 0,
+    "ed_volume": 8634.0,
+    "es_volume": 3730.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient063",
+    "ef": 0.7292740975803252,
+    "label": 0,
+    "ed_volume": 5042.0,
+    "es_volume": 1365.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient064",
+    "ef": 0.5498994275104441,
+    "label": 0,
+    "ed_volume": 6463.0,
+    "es_volume": 2909.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient065",
+    "ef": 0.660313630880579,
+    "label": 0,
+    "ed_volume": 4145.0,
+    "es_volume": 1408.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient066",
+    "ef": 0.6439617518592846,
+    "label": 0,
+    "ed_volume": 8471.0,
+    "es_volume": 3016.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient067",
+    "ef": 0.597350305234446,
+    "label": 0,
+    "ed_volume": 7699.0,
+    "es_volume": 3100.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient068",
+    "ef": 0.6008303677342823,
+    "label": 0,
+    "ed_volume": 5058.0,
+    "es_volume": 2019.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient069",
+    "ef": 0.5546492659053833,
+    "label": 0,
+    "ed_volume": 3065.0,
+    "es_volume": 1365.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient070",
+    "ef": 0.6242159803654214,
+    "label": 0,
+    "ed_volume": 3667.0,
+    "es_volume": 1378.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient071",
+    "ef": 0.5468300801936753,
+    "label": 0,
+    "ed_volume": 6609.0,
+    "es_volume": 2995.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient072",
+    "ef": 0.5498863871101012,
+    "label": 0,
+    "ed_volume": 4841.0,
+    "es_volume": 2179.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient073",
+    "ef": 0.6298150163220892,
+    "label": 0,
+    "ed_volume": 4595.0,
+    "es_volume": 1701.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient074",
+    "ef": 0.5856443719412724,
+    "label": 0,
+    "ed_volume": 6130.0,
+    "es_volume": 2540.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient075",
+    "ef": 0.5149581738267404,
+    "label": 0,
+    "ed_volume": 7053.0,
+    "es_volume": 3421.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient076",
+    "ef": 0.5872603184920377,
+    "label": 0,
+    "ed_volume": 6154.0,
+    "es_volume": 2540.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient077",
+    "ef": 0.6718933177022274,
+    "label": 0,
+    "ed_volume": 6824.0,
+    "es_volume": 2239.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient078",
+    "ef": 0.6298787210584345,
+    "label": 0,
+    "ed_volume": 9070.0,
+    "es_volume": 3357.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient079",
+    "ef": 0.576592082616179,
+    "label": 0,
+    "ed_volume": 6391.0,
+    "es_volume": 2706.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient080",
+    "ef": 0.6217827997489015,
+    "label": 0,
+    "ed_volume": 3186.0,
+    "es_volume": 1205.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient081",
+    "ef": 0.5545502001044023,
+    "label": 0,
+    "ed_volume": 11494.0,
+    "es_volume": 5120.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient082",
+    "ef": 0.5497897764992254,
+    "label": 0,
+    "ed_volume": 9038.0,
+    "es_volume": 4069.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient083",
+    "ef": 0.5475718533201189,
+    "label": 0,
+    "ed_volume": 2018.0,
+    "es_volume": 913.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient084",
+    "ef": 0.6105610561056105,
+    "label": 0,
+    "ed_volume": 6060.0,
+    "es_volume": 2360.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient085",
+    "ef": 0.5985414134398334,
+    "label": 0,
+    "ed_volume": 11518.0,
+    "es_volume": 4624.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient086",
+    "ef": 0.6120689655172413,
+    "label": 0,
+    "ed_volume": 3364.0,
+    "es_volume": 1305.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient087",
+    "ef": 0.46397764548657516,
+    "label": 0,
+    "ed_volume": 8231.0,
+    "es_volume": 4412.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient088",
+    "ef": 0.4840085287846482,
+    "label": 0,
+    "ed_volume": 10787.0,
+    "es_volume": 5566.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient089",
+    "ef": 0.6283821093318609,
+    "label": 0,
+    "ed_volume": 3622.0,
+    "es_volume": 1346.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient090",
+    "ef": 0.4486019736842105,
+    "label": 0,
+    "ed_volume": 2432.0,
+    "es_volume": 1341.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient091",
+    "ef": 0.5460526315789473,
+    "label": 0,
+    "ed_volume": 5168.0,
+    "es_volume": 2346.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient092",
+    "ef": 0.6110975906546605,
+    "label": 0,
+    "ed_volume": 8218.0,
+    "es_volume": 3196.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient093",
+    "ef": 0.585546522131888,
+    "label": 0,
+    "ed_volume": 5535.0,
+    "es_volume": 2294.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient094",
+    "ef": 0.4258797450817401,
+    "label": 0,
+    "ed_volume": 3609.0,
+    "es_volume": 2072.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient095",
+    "ef": 0.5536349269063611,
+    "label": 0,
+    "ed_volume": 10124.0,
+    "es_volume": 4519.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient096",
+    "ef": 0.5080427708042771,
+    "label": 0,
+    "ed_volume": 10755.0,
+    "es_volume": 5291.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient097",
+    "ef": 0.6007085916740478,
+    "label": 0,
+    "ed_volume": 5645.0,
+    "es_volume": 2254.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient098",
+    "ef": 0.5611055611055611,
+    "label": 0,
+    "ed_volume": 6006.0,
+    "es_volume": 2636.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient099",
+    "ef": 0.47251873722461957,
+    "label": 0,
+    "ed_volume": 8806.0,
+    "es_volume": 4645.0,
+    "num_frames": 2
+  },
+  {
+    "patient_id": "patient100",
+    "ef": 0.5788456894469934,
+    "label": 0,
+    "ed_volume": 4141.0,
+    "es_volume": 1744.0,
+    "num_frames": 2
+  }
+]

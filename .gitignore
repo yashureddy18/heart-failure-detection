@@ -1,7 +1,16 @@
-node_modules
-.env
+# Python virtual environments
+.venv/
+venv/
+env/
+.venv310/
+.venv311/
+
+# Python cache
 __pycache__/
 *.pyc
-.venv
-dist
-build
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System
+.DS_Store
